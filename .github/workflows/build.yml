@@ -46,4 +46,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: Music-Moon-Tag-Editor-APK
-       path: musicmoon_tag_editor/app/build/outputs/apk/debug/app-debug.apk
+          path: musicmoon_tag_editor/app/build/outputs/apk/debug/pp-debug.apk
